@@ -1,0 +1,28 @@
+#What is the purpose of the type() function? Show its output for: type(10), type(10.5), type(True), type ("hello")
+print("Checking type(10):", type(10))
+print("Checking type(10.5):", type(10.5))
+print("Checking type(True):", type(True))
+print("Checking type('hello'):", type("hello"))
+
+#Explain operator precedence in Python. Evaluate the expression: 3 + 4 * 2 ** 2 - 1
+calc = 3 + 4 * 2 ** 2 - 1
+print(calc)  #It followed the following sequence: -Raised to the power, -Multiplicationc, -Addition, & -Subtraction
+# In the Equation 3 + 4 * 2 ** 2 - 1
+# 2 ** 2 = 4 (Two raised to the power of 2 equals 4)
+# 4 * 4 = 16 (4 from the equation, multiplied by 4 gotten from 2 ** 2, give 16)
+# 3 + 16 = 19 (Adding 3 from the equation to the 16 obtained above gives 19)
+# 19 - 1 = 18 (The value 19, calculated from the previous equation, minus 1 equals 18.)
+
+#What is the difference between  break and continue statements? Write program segment:
+#for a loop that prints numbers from 1 to 10 but  skips 5 using continue.
+for i in range(1, 10):
+    if i == 5:
+        continue #From the output, the program verifies that 5 is in the range 1–10 and then continues generating numbers up to 10
+    print(i)
+print()
+
+#And also for a loop that stops at 5 using break
+for i in range(1, 10):
+    if i == 5:
+        break  #The output shows that the program stops generating numbers when it encounters 5 within the range of 1 to 10.
+print()
